@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "you-can-only-sleep-at-day:item/air_leggings"
+  }
+}

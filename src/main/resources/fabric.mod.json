@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "you-can-only-sleep-at-day",
+	"version": "${version}",
+	"name": "You can only sleep at Day",
+	"description": "This is a mod that steals your hypixel skyblock account",
+	"authors": [
+		"NotWinterrrr"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/you-can-only-sleep-at-day/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"net.notwinterrrr.startermod.TutorialModClient"
+		],
+		"main": [
+			"net.notwinterrrr.startermod.YouCanOnlySleepAtDay"
+		],
+		"fabric-datagen": [
+			"net.notwinterrrr.startermod.YouCanOnlySleepAtDayDataGenerator"
+		]
+	},
+	"mixins": [
+		"you-can-only-sleep-at-day.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
